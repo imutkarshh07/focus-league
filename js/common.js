@@ -6,6 +6,7 @@
     dsa: 'DSA / CP',
     opensource: 'Open source',
     aiml: 'AI / ML',
+    others: 'Others',
     speaking: 'Speaking'
   };
 
@@ -13,6 +14,7 @@
     dsa: '<path d="M8 6 3 12l5 6M16 6l5 6-5 6M13.5 4.5l-3 15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>',
     opensource: '<circle cx="12" cy="6" r="2.6" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="6" cy="18" r="2.6" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="18" cy="18" r="2.6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 8.6v3.2M10.6 12.4 7.4 15.6M13.4 12.4l3.2 3.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>',
     aiml: '<rect x="7" y="7" width="10" height="10" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>',
+    others: '<rect x="3.4" y="3.4" width="17.2" height="17.2" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="8.3" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="15.7" cy="12" r="1.2" fill="currentColor"/>',
     speaking: '<rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>'
   };
 

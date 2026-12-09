@@ -36,6 +36,10 @@
   };
 
   function selectCategory(cat) {
+    var known = Array.prototype.some.call(el.cats.children, function (btn) {
+      return btn.dataset.cat === cat;
+    });
+    if (!known) cat = el.cats.children[0].dataset.cat;
     state.category = cat;
     try { localStorage.setItem('fl.category', cat); } catch (e) { /* ignore */ }
     Array.prototype.forEach.call(el.cats.children, function (btn) {

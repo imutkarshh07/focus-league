@@ -4,8 +4,8 @@ An anonymous focus timer with a daily and weekly leaderboard, built for a studen
 that wants consistency and healthy competition without turning it into a social network.
 
 Start the clock only for work that moves your goals: competitive programming, open source
-and GSoC, your own AI/ML tracks, speaking practice. Assignments, event planning and busy
-work do not count.
+and GSoC, your own AI/ML tracks, and anything else that genuinely moves you forward.
+Assignments, event planning and busy work do not count.
 
 Live app: <https://focus-league-app.vercel.app>
 
