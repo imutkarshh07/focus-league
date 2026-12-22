@@ -1119,6 +1119,16 @@ a.tile:hover { border-color: var(--line-2); background: rgba(255, 255, 255, 0.04
 
 .sessions + .empty, .session-groups + .empty { padding-top: 22px; }
 
+/* On phones the floating tab bar sits over the bottom of the page, so the
+   stats empty state keeps a short footprint and clears it. */
+@media (max-width: 879px) {
+  .session-groups + .empty {
+    padding: 4px 16px 8px;
+    gap: 6px;
+  }
+  .session-groups + .empty .empty-icon { display: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: .001ms !important;

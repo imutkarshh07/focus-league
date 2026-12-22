@@ -11,6 +11,7 @@
     weekNote: document.getElementById('weekNote'),
     sessions: document.getElementById('sessions'),
     sessionCount: document.getElementById('sessionCount'),
+    groupSeg: document.getElementById('groupSeg'),
     empty: document.getElementById('empty')
   };
 
@@ -297,6 +298,8 @@
   function renderSessions(sessions, today) {
     el.sessions.innerHTML = '';
     el.sessionCount.textContent = sessions.length ? 'last ' + sessions.length : '';
+    /* Nothing to group when there is nothing to show, so the toggle stays out of the way. */
+    if (el.groupSeg) el.groupSeg.hidden = !sessions.length;
     if (!sessions.length) {
       el.empty.hidden = false;
       return;
